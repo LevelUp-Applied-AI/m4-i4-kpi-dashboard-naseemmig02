@@ -21,11 +21,11 @@ def connect_db():
         engine: SQLAlchemy engine instance
     Notes:
         Use DATABASE_URL environment variable if set, otherwise default to:
-        "postgresql+psycopg2://postgres:postgres@127.0.0.1:5433/amman_market"
+        "postgresql+psycopg://postgres:postgres@127.0.0.1:5433/amman_market"
     """
     url = os.environ.get(
         "DATABASE_URL",
-        "postgresql+psycopg2://postgres:postgres@127.0.0.1:5433/amman_market"
+        "postgresql+psycopg://postgres:postgres@127.0.0.1:5433/amman_market"
     )
     return create_engine(url)
 
