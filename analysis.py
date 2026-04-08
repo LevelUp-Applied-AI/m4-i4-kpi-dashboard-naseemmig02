@@ -24,8 +24,8 @@ def connect_db():
         "postgresql+psycopg://postgres:postgres@127.0.0.1:5433/amman_market"
     """
     url = os.environ.get(
-        "DATABASE_URL",
-        "postgresql+psycopg://postgres:postgres@127.0.0.1:5433/amman_market"
+    "DATABASE_URL",
+    "postgresql+psycopg://postgres:postgres@localhost:5432/amman_market"
     )
     return create_engine(url)
 
