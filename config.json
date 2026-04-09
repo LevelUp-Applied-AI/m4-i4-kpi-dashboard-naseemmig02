@@ -1,0 +1,34 @@
+{
+  "kpi_thresholds": {
+    "monthly_revenue": {
+      "label": "Monthly Revenue (JOD)",
+      "target": 2700,
+      "warning_below": 2300,
+      "unit": "JOD"
+    },
+    "avg_mom_growth": {
+      "label": "Avg Month-over-Month Growth (%)",
+      "target": 5.0,
+      "warning_below": 0.0,
+      "unit": "%"
+    },
+    "amman_revenue": {
+      "label": "Amman Total Revenue (JOD)",
+      "target": 14000,
+      "warning_below": 10000,
+      "unit": "JOD"
+    },
+    "top_category_aov": {
+      "label": "Top Category Avg Order Value (JOD)",
+      "target": 60.0,
+      "warning_below": 45.0,
+      "unit": "JOD"
+    },
+    "top_category_share": {
+      "label": "Top Category Revenue Share (%)",
+      "target": 20.0,
+      "warning_below": 15.0,
+      "unit": "%"
+    }
+  }
+}
